@@ -3,96 +3,93 @@ title: "When Humans Become Optional: The Velvet Cage and Nepal's Remittance Trap
 date: 2026-12-08T21:28:00+01:00
 draft: false
 toc: true
-description: "What happens when AI removes the economic need for human labor, why 'Pacified Rentism' is more likely than sci-fi dystopia, and what a small remittance economy like Nepal can actually do in the next 15 years."
+description: "What happens if AI removes the economic need for human labor, why 'Pacified Rentism' feels more plausible than sci-fi dystopia, and some hypothetical thoughts on what this means for a remittance economy like Nepal."
 tags: [economics, nepal, ai, automation, policy]
 ---
 
-In my [previous post](/blog/sovereign-equity-after-capitalism/), I sketched out a macro model for how an economy might work after AI breaks the wage-labor contract. While working through those notes, a much colder question kept nagging at me.
+In my [previous post](/blog/sovereign-equity-after-capitalism/), I wrote down some rough notes and simulations on how an economy might adapt if AI breaks the wage-labor contract. While thinking through that, a much colder question kept coming back to me.
 
-What if the people who end up owning the frontier models, data centers, energy grids, and robotics fleets simply realize they do not need the rest of us anymore? And if the world moves in that direction, what happens to a small, remittance-dependent country like **Nepal**?
+What if the people who end up owning the frontier models, data centers, energy grids, and robotics fleets simply realize they do not need the rest of us anymore? And if the world drifts in that direction, what does that mean for a small, remittance-dependent country like **Nepal**?
 
-These are my short notes on that question—still from the perspective of an engineer reading economics and thinking out loud.
+To be clear upfront, nobody has a concrete solution to any of this, and I definitely do not either. These are just short, hypothetical notes from an engineer reading economics and thinking out loud about the ideas being discussed.
 
 ---
 
 ## 1. When Elites Stop Needing Us
 
-For almost all of human history, the ruling class needed ordinary people for two things: **labor** (to farm, build, and manufacture) and **consumption** (to buy the output so profits could compound). That mutual dependence was the floor under every social contract, from labor unions to welfare states.
+For almost all of human history, the ruling class needed ordinary people for two things: **labor** (to farm, build, and manufacture) and **consumption** (to buy the output so profits could keep growing). That mutual dependence sat underneath every social contract, from labor unions to welfare states.
 
-If a small ownership class controls automated energy, chip fabs, frontier AI, and robotic manufacturing, money is just an accounting ledger. They can produce for themselves and trade with each other. Ordinary people stop being an economic asset and start looking like a security or ecological liability.
+In a hypothetical world where a small ownership class controls automated energy, chip fabs, frontier AI, and robotic manufacturing, money becomes mostly an accounting ledger. They can produce for themselves and trade with each other. Ordinary people stop being an economic necessity and risk being viewed as a security or ecological burden.
 
-In *Four Futures*, Peter Frase maps two grim outcomes under concentrated ownership: **Exterminism** (hierarchy + scarcity, where the surplus population is walled off or discarded) and **Rentism** (hierarchy + abundance, where everyone pays rent on intellectual property and compute).
+In *Four Futures*, Peter Frase outlines two bleak possibilities under concentrated ownership: **Exterminism** (hierarchy paired with scarcity, where a surplus population is walled off or left behind) and **Rentism** (hierarchy paired with abundance, where everyone pays rent on intellectual property and compute).
 
-Pure Exterminism makes for dramatic sci-fi, but it is probably *not* the default outcome—not because elites are benevolent, but because it is expensive and unstable:
+Pure Exterminism makes for dramatic sci-fi, though there are good reasons to think it is not the most likely path. Not because elites are uniquely benevolent, but because it would be expensive and unstable:
 
-- **The physical transition is not instant.** We are still decades away from fully closed-loop, self-repairing automated supply chains. Until then, elites still need human technicians, grid operators, and miners.
-- **Asymmetric sabotage scales downward.** Open-weight AI and cheap drones mean a desperate, cornered population can wreck pipelines, grids, and data centers far more cheaply than elites can defend them.
-- **Elites are not a hive mind.** Rival nations and rival billionaires compete with each other; no one wants to destabilize their own domestic base first.
-- **The Praetorian Guard problem.** Whoever controls the security robots or the AI kill-switches holds the real power.
+- **The physical transition takes a long time.** We are still decades away from fully closed-loop, self-repairing automated supply chains. Until then, systems still need human technicians, grid operators, and miners.
+- **Asymmetric sabotage scales downward.** Open-weight AI and cheap drones mean a desperate, cornered population can disrupt pipelines, grids, and data centers much more cheaply than elites can defend them.
+- **Elites are not a single unified group.** Rival nations and rival billionaires compete with each other, and no one wants to destabilize their own domestic base first.
+- **The Praetorian Guard problem.** Whoever controls the security systems or the AI kill-switches holds the real leverage.
 
-The far more realistic equilibrium is **Pacified Rentism**—a **Velvet Cage**. Instead of fighting the public, the system gives everyone cheap automated survival, subsidized food, and infinitely personalized algorithmic entertainment. Nobody starves, nobody revolts, and by the time people realize they have zero economic leverage left, the exit door has quietly locked.
+A more plausible scenario is **Pacified Rentism**, sometimes called a **Velvet Cage**. Instead of fighting the public, the system provides cheap automated survival, subsidized basics, and endless personalized entertainment. Nobody starves, nobody revolts, and people slowly lose their economic leverage without really noticing when the door closed.
 
 ---
 
 ## 2. Two Velvet Cages: US vs. China
 
-Geopolitical competition makes this lock-in faster, not slower. In both Washington and Beijing, slowing down to spread ownership looks like unilateral disarmament. Both superpowers are sprinting toward their own version of the Velvet Cage:
+Geopolitical competition could easily speed this up. In both Washington and Beijing, slowing down to rethink ownership looks like unilateral disarmament. You can already see two different versions of this trajectory taking shape:
 
-- **The US (Corporate Cloud-Rentism):** Massive private capex ($285.9B in private AI investment in 2025, with hyperscaler spending surging toward $800B+). Consumers get huge free utility ($172B in estimated consumer surplus in the Stanford 2026 AI Index), while early-career leverage quietly erodes—entry-level software developer employment for ages 22–25 has already dropped roughly 20% since 2024.
-- **China (State-Managed Physical Automation):** Commoditizing open-weight software while dominating physical hardware, energy, and robotics—over 2 million industrial robots installed, humanoid robots dropping below $5,000, and IT sector revenues surging (+31.9% YoY in Q3 2026 A-share filings) while per-capita employee pay barely moved (+0.3%).
+- **The US (Corporate Cloud-Rentism):** Enormous private capital is flowing into AI ($285.9B in private AI investment in 2025, with hyperscaler spending heading toward $800B+). Consumers get a lot of free utility ($172B in estimated consumer surplus in the Stanford 2026 AI Index), while early-career leverage quietly weakens. Entry-level software developer employment for ages 22 to 25 has already dropped roughly 20% since 2024.
+- **China (State-Managed Physical Automation):** Open-weight software is being commoditized while investment pours into physical hardware, energy, and robotics. China has over 2 million industrial robots installed and humanoid robots dropping below $5,000. In Q3 2026 A-share filings, IT sector revenues jumped +31.9% year over year while per-capita employee pay barely moved (+0.3%).
 
-There is one accidental crack in the software cage: open-weight models have closed the gap with proprietary frontier models to just a few percentage points. Software rent is getting harder to monopolize. That pushes the real bottleneck down into the physical world: **energy, land, cooling, chip fabs, and robotic fleets**.
-
----
-
-## 3. Why Nepal Gets Hit First
-
-Rich countries at least have capital stocks, sovereign bond markets, and tech giants they can tax. Small countries that export human labor do not.
-
-Nepal does not really export goods—merchandise exports sit around **3–4% of GDP**. Nepal exports human bodies. Official remittances hit **NPR 2.18 trillion (~33% of GDP)** in FY 2025/26, roughly six times the global average. More than a third of Nepali households depend on remittances, and **72.3%** of that money goes straight into daily consumption.
-
-Worse, remittances have created a perverse political equilibrium. Every ambitious young Nepali walking through the *"Nepali With Working Visa"* gate at Tribhuvan International Airport is one fewer angry citizen demanding accountability in Kathmandu. Record remittance inflows act as a painkiller—keeping foreign reserves comfortable enough to delay reform, and even letting the country push its UN Least Developed Country (LDC) graduation back a third time to 2029.
-
-Automation will not wipe out Gulf construction jobs tomorrow morning. Instead, it hits Nepal in **two distinct waves**:
-
-1. **Wave 1 (Now to 5 years) — The Cognitive & Clerical Squeeze:** Agentic coding and BPO automation directly threaten Nepal's $1B+ IT outsourcing sector, while Gulf localization policies (*Saudization* and *Emiratization*) squeeze Nepali migrants out of mid-skill office and administrative roles.
-2. **Wave 2 (10 to 25 years) — Embodied & Modular Automation:** Automated warehouses, pre-fabricated modular construction, and robotic hospitality across the GCC, Malaysia, and East Asia shrink demand for low-skill migrant labor—right when Nepal has almost no domestic industrial base to absorb returning workers.
-
-If remittances ever fall by even 25–30%, the math breaks fast: a Sri Lanka-style foreign exchange crunch, Kathmandu real estate deflation dragging down domestic banks, and hundreds of thousands of returning workers landing in a stagnant economy all at once.
+One interesting crack in the software cage is that open-weight models have closed the gap with proprietary frontier models to just a few percentage points. Software rent is getting harder to monopolize. That pushes the real bottleneck down into the physical world: **energy, land, cooling, chip fabs, and robotic fleets**.
 
 ---
 
-## 4. What Hard Leverage Nepal Actually Has (A 10–15 Year Window)
+## 3. Why Nepal Could Feel It Early
 
-Nepal is not going to become "Silicon Valley of the Himalayas." It cannot out-subsidize the US or out-manufacture China. Survival means monetizing **physical bottlenecks that AI cannot synthesize out of thin air**:
+Rich countries at least have deep capital stocks, sovereign bond markets, and tech giants they can tax. Small countries that rely on exporting human labor are in a much tougher spot.
 
-1. **Firm Clean Energy and Cool-Climate Compute Shells:** Nepal already has a 10-year, 10,000 MW power export framework with India, though electricity exports (~NPR 29.3B in FY 2025/26) are still tiny compared to remittances. The trick is respecting Himalayan river physics: Nepal has a massive **monsoon surplus** (~4,100 MW) and a **winter dry-season deficit** (450–500 MW).
-   - **Never buy depreciating GPUs with public money** (and avoid Bhutan-style exposure to volatile Bitcoin mining).
-   - Instead, own the **30-year physical shell**—land, high-voltage substations, and cool highland water/air cooling—and lease power to global AI labs. Start with **Tier A interruptible monsoon compute** (<$0.04/kWh) for batch model training, and graduate to **Tier B 24/7 inference** once reservoir storage projects like Tanahu (140 MW) and Budhi Gandaki (1,200 MW) come online.
-2. **High-Trust Specialized Engineering:** Generic junior coding body-shops are dying. Niche, high-trust systems engineering, security, and physical-world integration still command real margins.
-3. **Human-Scarcity Geography:** When digital goods are infinite and free, un-replicable physical experiences—Himalayan eco-tourism, high-altitude wellness, specialty mountain agriculture—become structurally scarcer, not less valuable.
+Nepal exports very few physical goods, with merchandise exports sitting around **3 to 4% of GDP**. Mostly, Nepal exports human labor. Official remittances reached **NPR 2.18 trillion (about 33% of GDP)** in FY 2025/26, roughly six times the global average. More than a third of Nepali households depend on remittances, and **72.3%** of that money goes straight into daily consumption.
+
+Remittances have also created an awkward political equilibrium. Every ambitious young Nepali walking through the *"Nepali With Working Visa"* gate at Tribhuvan International Airport is one fewer frustrated citizen demanding accountability in Kathmandu. Record remittance inflows act like a painkiller. They keep foreign reserves comfortable enough to postpone hard reforms, and even helped push Nepal's UN Least Developed Country (LDC) graduation back a third time to 2029.
+
+Automation will not erase Gulf construction jobs overnight. If it hits, it is more likely to arrive in **two separate waves**:
+
+1. **Wave 1 (Now to 5 years), the cognitive and clerical squeeze:** Agentic coding and BPO automation put pressure on Nepal's $1B+ IT outsourcing sector, while Gulf localization policies (*Saudization* and *Emiratization*) narrow the space for Nepali migrants in mid-skill office and administrative roles.
+2. **Wave 2 (10 to 25 years), embodied and modular automation:** Automated warehouses, pre-fabricated modular construction, and robotic hospitality across the GCC, Malaysia, and East Asia could gradually shrink demand for low-skill migrant labor, right when Nepal has very little domestic industry ready to absorb returning workers.
+
+In a scenario where remittances drop by even 25 to 30%, the pressure would build quickly: a foreign exchange crunch, Kathmandu real estate cooling down and stressing domestic banks, and hundreds of thousands of returning workers coming home to a stagnant job market at the same time.
 
 ---
 
-## 5. The Real Boss Fight: Preventing Political Capture
+## 4. Hypothetical Directions Worth Thinking About
 
-Anyone who knows Nepal knows the obvious objection: *even if hydropower and compute shells generate billions, won't Kathmandu's political syndicates just loot it?*
+Nepal is obviously not going to turn into the "Silicon Valley of the Himalayas." It cannot out-subsidize the US or out-manufacture China. Nobody has a proven blueprint for how a small remittance economy navigates a post-AI world, so any discussion here is strictly hypothetical. Still, a few grounded ideas stand out if you ask what stays valuable when digital labor gets cheap:
 
-If you design a normal state-owned enterprise, yes. The only way a resource windfall survives in a low-trust political system is a **zero-trust sovereign fund**—call it the **Himalayan Energy & Compute Fund (HECF)**—engineered assuming politicians *will* try to raid it:
+1. **Focusing on Self-Sustenance First:** Before chasing trendy tech bets, the most practical cushion against a remittance shock is simply relying less on imports for basic survival. Nepal already has significant hydropower potential (including a 10-year, 10,000 MW power export framework with India, though electricity exports of ~NPR 29.3B in FY 2025/26 are still tiny next to remittances). Using clean domestic energy to lower local power costs, modernize mountain agriculture and cold storage, support small-scale local manufacturing, and strengthen food and energy self-reliance would reduce how badly an external shock hurts ordinary families. Some people also float the idea of using Nepal's monsoon hydro surplus and cool highland climate to host seasonal data-center power shells down the line, though that is far more speculative and comes with big infrastructure hurdles.
+2. **Leaning Much Harder Into Tourism:** This might be Nepal's most durable natural advantage in an AI-heavy world. When software, digital media, and routine services become infinite and nearly free, real-world physical experiences that cannot be replicated on a screen could become structurally more valuable, not less. AI cannot replace standing in the Himalayas, trekking through mountain villages, experiencing genuine Nepali hospitality, or spending time in high-altitude wellness and eco-tourism retreats. The interesting question is not just how to get more tourists, but how to shift toward higher-value, sustainable tourism where more of the revenue stays with local communities instead of leaking out.
+3. **High-Trust, Specialized Work:** Generic junior coding and routine BPO outsourcing look vulnerable to automation. If Nepal's tech and services sector adapts, it probably has to move toward smaller, higher-trust niches like complex systems engineering, security, and work tied closely to physical infrastructure.
 
-- **Protect the INR peg first.** Never drain Nepal Rastra Bank's core reserves. Seed the fund strictly with excess FX above a hard 12-month import cover floor, plus free-energy equity from mega-projects (like Nepal's 21.9% / 197 MW stake in Arun III), export royalties, and compute shell leases.
-- **Split the fund into three hard-coded buckets:**
-  - **50% Offshore Global Endowment:** Passive global index funds held outside domestic political reach, earning hard currency.
-  - **30% Multilateral Co-Investment Facility:** Zero solo domestic projects. Every dollar spent on domestic storage hydro or grids must be co-invested alongside at least 25% ADB, World Bank, or IFC capital under international procurement rules.
-  - **20% *Nagarik* Capital Dividend:** Annual direct payouts tied to the National ID. This is not charity—it is **political armor**. If 30 million citizens receive a visible yearly dividend from the fund, any politician who tries to raid it faces immediate mass revolt.
-- **Constitutional Firewalls:** A hard 3% real-yield annual spending cap (requiring a two-thirds supermajority plus a national referendum to touch principal), FATF grey-list exit and NRB independence as legal prerequisites, a staggered 7-year non-renewable board, and a machine-readable public ledger where undisclosed Power Purchase Agreements are legally void.
+---
+
+## 5. The Hardest Question: Avoiding Political Capture
+
+Anyone who follows Nepali politics immediately runs into the same wall: *even if tourism, clean energy, or domestic industries generate real surplus over the next decade, how do you stop political syndicates from capturing or mismanaging it?*
+
+There is no easy answer to this, and pretending a clever policy design fixes low institutional trust would be naive. When economists and policy thinkers talk about managing national wealth in low-trust environments, a few conceptual ideas usually come up:
+
+- **Protecting monetary stability first:** Any long-term national savings idea would have to leave core central bank reserves untouched so the INR peg stays safe, drawing only from genuine surpluses or project royalties.
+- **Reducing domestic political discretion:** Ideas here range from holding a share of long-term reserves in passive offshore index funds outside daily political reach, to requiring co-investment and international procurement rules with institutions like the ADB or World Bank on major domestic projects, to publishing machine-readable open ledgers for public contracts.
+- **Giving citizens a direct stake:** Another concept people discuss (inspired loosely by places like Alaska) is routing a portion of national resource or energy returns directly to citizens as a small annual dividend. The theory is that if millions of people visibly benefit from a shared fund, it becomes politically much harder for any government to quietly raid it.
+
+Again, these are just ideas on paper, not concrete solutions. Institutional change rarely happens smoothly, and turning concepts like these into reality in Nepal would face enormous political resistance.
 
 ---
 
 ## Closing Thought
 
-None of this happens automatically in calm weather—reforms like this usually only become politically possible when a crisis forces a coalition of diaspora returnees, honest technocrats, and young voters to demand a new deal.
+Nobody really knows how fast automation will reshape global labor markets, or what a workable exit ramp looks like for countries built on remittances. What does seem clear is that Nepal's current model of exporting young people probably has a shelf life, whether anyone plans for it or not.
 
-The uncomfortable reality is that Nepal's remittance era has an expiration date, whether Kathmandu plans for it or not. We probably have a 10-to-15-year window while physical automation is still ramping up. Either we use that window to turn our rivers and geography into shared, un-raidable national equity—or we sleepwalk straight into the wrong side of the Velvet Cage.
+If there is a 10 to 15 year window before physical automation catches up with migrant labor, it feels worth at least talking honestly about self-sustenance, sustainable tourism, and how shared national wealth could ever be protected. I do not have the answers, just a growing sense that waiting until the remittances slow down will be way too late.
 
-*(If you want the broader global model and the Python simulations behind these ideas, see the companion post: [After Capitalism: Designing and Simulating a Post-AI Economic System](/blog/sovereign-equity-after-capitalism/).)*
+*(If you want the broader global thought experiment and the Python simulations I played around with, see the companion post: [After Capitalism: Exploring a Post-AI Economic System](/blog/sovereign-equity-after-capitalism/).)*
