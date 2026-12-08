@@ -7,7 +7,7 @@ description: "An engineer's working notes on why AI breaks the wage-labor contra
 tags: [economics, ai, simulation, policy, sovereign-equity, solarpunk]
 ---
 
-> Gemini 4 Neon (Medium) and OpenCode (`hy4-flash-free`) were used for literature synthesis, Python simulation engineering, and drafting. All numbers below come from primary economic sources and 99 local simulation runs.
+> All numbers below come from primary economic sources and 99 local simulation runs.
 
 Greetings! Usually I write here about LLM serving, prompt caching, and systems engineering. This post is a departure into a domain I am very much a beginner in: macroeconomics and political economy.
 
