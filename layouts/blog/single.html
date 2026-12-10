@@ -43,6 +43,28 @@
 
     <article class="blog-content">
       {{ .Content }}
+
+      {{ if or .PrevInSection .NextInSection }}
+        <nav class="post-nav" aria-label="Adjacent blog posts">
+          <div class="post-nav-item post-nav-prev">
+            {{ with .PrevInSection }}
+              <a href="{{ .RelPermalink }}">
+                <span class="post-nav-label">← Previous post</span>
+                <span class="post-nav-title">{{ .Title }}</span>
+              </a>
+            {{ end }}
+          </div>
+          <div class="post-nav-item post-nav-next">
+            {{ with .NextInSection }}
+              <a href="{{ .RelPermalink }}">
+                <span class="post-nav-label">Next post →</span>
+                <span class="post-nav-title">{{ .Title }}</span>
+              </a>
+            {{ end }}
+          </div>
+        </nav>
+      {{ end }}
+
       {{ partial "remark42.html" . }}
     </article>
   </main>

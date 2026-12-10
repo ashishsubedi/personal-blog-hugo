@@ -23,20 +23,34 @@
 
   {{ $ogTitle := cond .IsHome $title .Title }}
   {{ $ogType := cond .IsPage "article" "website" }}
+  {{ $hasCustomImage := isset .Params "image" }}
   {{ $ogImage := (.Params.image | default "images/me.jpg") | absURL }}
+  {{ $ogImageAlt := .Params.imageAlt | default $ogTitle }}
+  {{ $twitterCard := cond $hasCustomImage "summary_large_image" "summary" }}
   <meta property="og:title" content="{{ $ogTitle }}">
   <meta property="og:description" content="{{ $desc }}">
   <meta property="og:url" content="{{ .Permalink }}">
   <meta property="og:site_name" content="{{ .Site.Title }}">
   <meta property="og:type" content="{{ $ogType }}">
   <meta property="og:image" content="{{ $ogImage }}">
+  <meta property="og:image:alt" content="{{ $ogImageAlt }}">
+  {{ with .Params.imageWidth }}
+    <meta property="og:image:width" content="{{ . }}">
+  {{ end }}
+  {{ with .Params.imageHeight }}
+    <meta property="og:image:height" content="{{ . }}">
+  {{ end }}
   {{ if and .IsPage (not .PublishDate.IsZero) }}
     <meta property="article:published_time" content="{{ .PublishDate.Format "2006-01-02T15:04:05Z07:00" }}">
   {{ end }}
-  <meta name="twitter:card" content="summary">
+  {{ if and .IsPage (not .Lastmod.IsZero) (gt .Lastmod .PublishDate) }}
+    <meta property="article:modified_time" content="{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}">
+  {{ end }}
+  <meta name="twitter:card" content="{{ $twitterCard }}">
   <meta name="twitter:title" content="{{ $ogTitle }}">
   <meta name="twitter:description" content="{{ $desc }}">
   <meta name="twitter:image" content="{{ $ogImage }}">
+  <meta name="twitter:image:alt" content="{{ $ogImageAlt }}">
 
   <link rel="apple-touch-icon" sizes="180x180" href="{{ "apple-touch-icon.png" | absURL }}">
   <link rel="icon" type="image/png" sizes="32x32" href="{{ "favicon-32x32.png" | absURL }}"> 
@@ -69,6 +83,11 @@
     iframe,
     .demo-container {
       filter: invert(100%);
+    }
+
+    dialog.img-lightbox,
+    dialog.img-lightbox img {
+      filter: none !important;
     }
   </style>
 
