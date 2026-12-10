@@ -39,6 +39,10 @@ params:
     name: Ashish Subedi
     email: iamashishsubedi@gmail.com
 
+  remark42:
+    host: https://comments.asubedi.com.np
+    siteId: asubedi
+
 menu:
   nav:
     - name: Home

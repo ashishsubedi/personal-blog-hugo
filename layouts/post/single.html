@@ -35,8 +35,10 @@
         </ul>
       </div>
     {{ end }}
+    {{ partial "remark42-jump.html" . }}
 
 
     {{ .Content }}
+    {{ partial "remark42.html" . }}
   </main>
 {{ end }}
