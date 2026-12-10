@@ -1,9 +1,32 @@
 {{- if and .Site.Params.remark42.host (ne .Params.comments false) -}}
+<style>
+  .jump-to-comments {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-top: 0.75rem;
+    padding: 0.3rem 0.75rem;
+    font-size: 0.85rem;
+    line-height: 1.2;
+    border: 1px solid rgba(128, 128, 128, 0.4);
+    border-radius: 999px;
+    color: inherit;
+    text-decoration: none;
+    vertical-align: middle;
+    transition: border-color 0.15s ease, opacity 0.15s ease;
+  }
+  .jump-to-comments:hover {
+    border-color: currentColor;
+  }
+  .jump-to-comments > * {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+</style>
 <a
   href="#comments"
   class="jump-to-comments"
   onclick="var el=document.getElementById('comments');if(el){event.preventDefault();el.scrollIntoView({behavior:'smooth'});}"
-  style="display:inline-flex;align-items:center;gap:0.35rem;margin-top:0.65rem;padding:0.25rem 0.7rem;font-size:0.85rem;line-height:1.4;border:1px solid rgba(128,128,128,0.4);border-radius:999px;color:inherit;text-decoration:none;vertical-align:middle;"
 >
   <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;">
     <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
