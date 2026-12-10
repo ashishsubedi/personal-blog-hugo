@@ -542,13 +542,14 @@ caption {
         line-height: 1.4;
     }
     .has-toc .toc-collapsible summary {
-        list-style: none;
-        margin-left: 0;
+        cursor: pointer;
+        list-style-position: outside;
+        margin-left: 0.9rem;
         font-size: 0.85rem;
-        pointer-events: none;
+        user-select: none;
     }
-    .has-toc .toc-collapsible summary::-webkit-details-marker {
-        display: none;
+    .has-toc .toc-collapsible summary:hover {
+        opacity: 0.8;
     }
 }
 
@@ -658,18 +659,36 @@ caption {
 
 /* Notes and warnings */
 .note {
-    border-left: 0.5rem solid;
+    border-left: 3px solid #555;
+    background-color: #f6f8fa;
+    border-radius: 0 6px 6px 0;
+    padding: 0.7rem 0.95rem;
     font-size: 0.85rem;
-}
-.note .sign {
-    height: 2.25rem;
-    width: 2.25rem;
+    line-height: 1.45;
 }
 .note > div {
-    margin-left: 0.75rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    margin-left: 0;
+    margin-top: 0;
+    background: transparent;
+}
+.note .sign {
+    flex-shrink: 0;
+    height: 1.05rem;
+    width: 1.05rem;
+    margin-top: 0.18rem;
+}
+.note .note-body {
+    margin-top: 0;
+    background: transparent;
+}
+.note .note-body > :first-child {
+    margin-top: 0;
 }
 .note > div > img:first-child {
-    height: 1.5rem;
+    height: 1.25rem;
 }
 .note > div >:first-child + * {
     margin-top: 0;
@@ -1197,4 +1216,232 @@ h1 svg {
 ::selection {
   background: rgba(0,0,0,.8);
   color: #fefefe;
+}
+
+/* Responsive blog data tables */
+.table-wrapper {
+  overflow-x: auto;
+  max-inline-size: 100%;
+  margin-top: 1.5rem;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  -webkit-overflow-scrolling: touch;
+}
+.table-wrapper:focus {
+  outline: 2px solid #555;
+  outline-offset: 2px;
+}
+.table-wrapper table {
+  table-layout: auto;
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.85rem;
+  margin-top: 0;
+}
+.table-wrapper th,
+.table-wrapper td {
+  border: 0;
+  border-bottom: 1px solid #d0d7de;
+  border-right: 1px solid #e5e9ef;
+  padding: 0.55rem 0.75rem;
+  line-height: 1.35;
+  vertical-align: middle;
+}
+.table-wrapper th:last-child,
+.table-wrapper td:last-child {
+  border-right: 0;
+}
+.table-wrapper tbody tr:last-child th,
+.table-wrapper tbody tr:last-child td {
+  border-bottom: 0;
+}
+.table-wrapper thead th {
+  background-color: #f3f5f8;
+  font-weight: 700;
+  white-space: nowrap;
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+}
+.table-wrapper tbody th {
+  font-weight: 600;
+  text-align: left;
+  min-width: 9.5rem;
+  background-color: #fefefe;
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 2;
+  box-shadow: 1px 0 0 #d0d7de;
+}
+.table-wrapper thead th:first-child {
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 3;
+  box-shadow: 1px 0 0 #d0d7de;
+}
+.table-wrapper tbody td {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Full-width readable blog figures & click-to-zoom lightbox */
+.blog-content img {
+  max-width: 100%;
+  max-height: none;
+  height: auto;
+  display: block;
+  margin: 1.25rem auto;
+  border-radius: 6px;
+  border: 1px solid #d0d7de;
+  cursor: zoom-in;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.blog-content img:hover,
+.blog-content img:focus-visible {
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.14);
+}
+dialog.img-lightbox {
+  margin: auto;
+  padding: 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 8px;
+  background: #ffffff;
+  color: #111111;
+  max-width: min(96vw, 1500px);
+  max-height: 94vh;
+  overflow: auto;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
+}
+dialog.img-lightbox::backdrop {
+  background: rgba(10, 12, 16, 0.82);
+  backdrop-filter: blur(3px);
+}
+dialog.img-lightbox .img-lightbox-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  background: transparent;
+}
+dialog.img-lightbox .img-lightbox-caption {
+  font-size: 0.82rem;
+  color: #333333;
+  margin-top: 0;
+  background: transparent;
+}
+dialog.img-lightbox .img-lightbox-close {
+  flex-shrink: 0;
+  font-size: 1.15rem;
+  line-height: 1;
+  padding: 0.35rem 0.65rem;
+  border-radius: 4px;
+  background: #111111;
+  color: #fefefe;
+  cursor: pointer;
+  margin-top: 0;
+}
+dialog.img-lightbox img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: calc(90vh - 4rem);
+  height: auto;
+  margin: 0 auto;
+  cursor: zoom-out;
+  border: 0;
+}
+
+/* Previous / Next blog navigation */
+.post-nav {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #d0d7de;
+}
+.post-nav-item {
+  margin-top: 0;
+}
+.post-nav-item a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  height: 100%;
+  padding: 0.9rem 1rem;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+.post-nav-item a:hover,
+.post-nav-item a:focus-visible {
+  border-color: #111;
+  background-color: #f6f8fa;
+}
+.post-nav-next a {
+  text-align: right;
+}
+.post-nav-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  opacity: 0.72;
+  margin-top: 0;
+}
+.post-nav-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-top: 0;
+}
+@media screen and (max-width: 38em) {
+  .post-nav {
+    grid-template-columns: 1fr;
+  }
+  .post-nav-next a {
+    text-align: left;
+  }
+}
+
+/* Clickable footnotes */
+a.footnote-ref {
+  border-bottom: none;
+  font-size: 0.78em;
+  padding: 0 0.12em;
+  text-decoration: none;
+}
+a.footnote-ref:hover,
+a.footnote-ref:focus {
+  text-decoration: underline;
+}
+.footnotes {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #d0d7de;
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+.footnotes hr {
+  display: none;
+}
+.footnotes ol {
+  margin-left: 1.5rem;
+}
+.footnotes li {
+  scroll-margin-top: 2rem;
+}
+.footnotes li p {
+  margin-top: 0;
+}
+a.footnote-backref {
+  border-bottom: none;
+  margin-left: 0.3rem;
+  text-decoration: none;
+}
+sup[id^="fnref:"] {
+  scroll-margin-top: 3rem;
 }

@@ -211,3 +211,81 @@
     wrapper.appendChild(btn);
   });
 }());
+
+/* Click-to-zoom lightbox for blog figures using native <dialog closedby="any"> */
+(function () {
+  var imgs = document.querySelectorAll('.blog-content img');
+  if (!imgs.length || typeof HTMLDialogElement === 'undefined') return;
+
+  var dialog = document.createElement('dialog');
+  dialog.className = 'img-lightbox';
+  dialog.setAttribute('closedby', 'any');
+  dialog.setAttribute('aria-label', 'Zoomed figure');
+
+  var bar = document.createElement('div');
+  bar.className = 'img-lightbox-bar';
+
+  var caption = document.createElement('span');
+  caption.className = 'img-lightbox-caption';
+
+  var closeBtn = document.createElement('button');
+  closeBtn.type = 'button';
+  closeBtn.className = 'img-lightbox-close';
+  closeBtn.setAttribute('aria-label', 'Close zoomed image');
+  closeBtn.textContent = '×';
+  closeBtn.addEventListener('click', function () {
+    dialog.close();
+  });
+
+  bar.appendChild(caption);
+  bar.appendChild(closeBtn);
+
+  var zoomedImg = document.createElement('img');
+  zoomedImg.addEventListener('click', function () {
+    dialog.close();
+  });
+
+  dialog.appendChild(bar);
+  dialog.appendChild(zoomedImg);
+  document.body.appendChild(dialog);
+
+  /* Light-dismiss fallback for browsers without <dialog closedby> (e.g. Safari) */
+  if (!('closedBy' in HTMLDialogElement.prototype)) {
+    dialog.addEventListener('click', function (event) {
+      if (event.target !== dialog) return;
+      var rect = dialog.getBoundingClientRect();
+      var inside = (
+        rect.top <= event.clientY &&
+        event.clientY <= rect.top + rect.height &&
+        rect.left <= event.clientX &&
+        event.clientX <= rect.left + rect.width
+      );
+      if (!inside) {
+        dialog.close();
+      }
+    });
+  }
+
+  function openLightbox(img) {
+    zoomedImg.src = img.currentSrc || img.src;
+    zoomedImg.alt = img.alt || '';
+    caption.textContent = img.alt || 'Click image or press Esc to close';
+    dialog.showModal();
+  }
+
+  Array.prototype.forEach.call(imgs, function (img) {
+    if (img.closest('a')) return;
+    img.setAttribute('tabindex', '0');
+    img.setAttribute('role', 'button');
+    img.setAttribute('aria-label', img.alt ? 'Zoom image: ' + img.alt : 'Zoom image');
+    img.addEventListener('click', function () {
+      openLightbox(img);
+    });
+    img.addEventListener('keydown', function (event) {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        openLightbox(img);
+      }
+    });
+  });
+}());
