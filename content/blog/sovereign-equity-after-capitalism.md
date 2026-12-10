@@ -5,9 +5,9 @@ lastmod: 2026-12-10T20:45:00+01:00
 draft: false
 toc: true
 description: "An engineer's working notes on why AI might break the wage-labor contract, a hypothetical two-layer Sovereign Equity model, and 99 local simulation runs trying to break it."
-image: "/images/sovereign-equity-after-capitalism/og-card.png"
-imageWidth: 1200
-imageHeight: 630
+image: "/images/sovereign-equity-after-capitalism/og-card.png?v=2"
+imageWidth: 2400
+imageHeight: 1260
 imageAlt: "After Capitalism: Wealth Gini over 30 years under a severe AI shock across Pure Capitalism, Nordic Social Democracy, and Sovereign Equity."
 tags: [economics, ai, simulation, policy, sovereign-equity]
 ---
