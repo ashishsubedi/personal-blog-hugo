@@ -254,6 +254,8 @@ That is why sketching, simulating, and stress-testing rough ideas *before* a cri
 
 If you are an economist, policy researcher, or builder who spotted a flaw in the CES calibration, a blind spot in the destination-levy mechanics, or a paper I should read next, please drop a note in the comments below. This is a living draft, and the whole point of putting it out early is to find out what I got wrong.
 
+> **Try the Simulation Yourself:** You can experiment with every lever directly in your browser (payout rate, destination AI levy, equity warrant rate and cap, cash/commons split, estate threshold, housing elasticity, and capital flight) in the [**Interactive Sovereign Equity Playground**](https://ashishsubedi.github.io/sovereign-equity-sim/), or inspect and run the full Python simulation suite on [**GitHub**](https://github.com/ashishsubedi/sovereign-equity-sim).
+
 *(Companion essay: if you are interested in the darker flip side of this question, and what happens to a small remittance-dependent economy like Nepal if human labor loses leverage, see [When Humans Become Optional: The Velvet Cage and Nepal's Remittance Trap](/blog/when-humans-become-optional-nepal/).)*
 
 ---
