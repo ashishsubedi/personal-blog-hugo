@@ -1,0 +1,13 @@
+{{ define "main" }}
+  <main id="main" class="site-main" style="text-align: center; padding: 5rem 0 6rem;">
+    <svg width="110" height="90" viewBox="0 0 64 64" role="img" aria-label="Sleeping cat" style="margin: 0 auto 1rem; display: block;">
+      <path d="M18 30 L16 14 L28 24 Q32 23 36 24 L48 14 L46 30 C49 36 47 47 32 47 C17 47 15 36 18 30 Z" fill="var(--cat-fill)" stroke="var(--cat-rim)" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M23 34 Q26.5 37.5 30 34" fill="none" stroke="var(--cat-rim)" stroke-width="2.1" stroke-linecap="round"/>
+      <path d="M34 34 Q37.5 37.5 41 34" fill="none" stroke="var(--cat-rim)" stroke-width="2.1" stroke-linecap="round"/>
+      <circle cx="32" cy="39.5" r="2" fill="var(--accent)"/>
+    </svg>
+    <h1 style="margin-bottom: 0.5rem;">404</h1>
+    <p style="color: var(--ink-muted); margin: 0 0 1.5rem;">Nothing here—just a napping cat.</p>
+    <a href="{{ "/" | relURL }}" style="font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.85rem;">← back home</a>
+  </main>
+{{ end }}
