@@ -1,5 +1,5 @@
 {{ if and (eq .Params.toc true) (in .TableOfContents "<li>") }}
-  <details class="toc toc-collapsible">
+  <details class="toc toc-collapsible" open>
     <summary id="toc-heading">{{ T "table_of_contents" }}</summary>
     <nav aria-labelledby="toc-heading">
       {{ .TableOfContents }}

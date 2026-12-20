@@ -4,14 +4,16 @@
     <div class="blog-header">
       <h1>{{ .Title }}</h1>
 
-      <div class="date">
+      <div class="blog-meta-row">
         {{ $dateFormat := $.Site.Params.dateFormat | default "Jan 2, 2006" }}
         {{ $publishDate := .PublishDate }}
-        <strong>{{ T "publish_date" }} </strong>{{ $publishDate.Format $dateFormat }} · {{ .ReadingTime }} min read
+        <span>{{ $publishDate.Format $dateFormat }}</span>
+        <span class="sep">·</span>
+        <span>{{ .ReadingTime }} min read</span>
         {{ with .Lastmod }}
           {{ if gt . $publishDate }}
-            <br>
-            <strong>{{ T "last_updated" }} </strong>{{ .Format $dateFormat }}
+            <span class="sep">·</span>
+            <span>updated {{ .Format $dateFormat }}</span>
           {{ end }}
         {{ end }}
       </div>

@@ -5,18 +5,21 @@
     align-items: center;
     gap: 0.4rem;
     margin-top: 0.75rem;
-    padding: 0.3rem 0.75rem;
-    font-size: 0.85rem;
+    padding: 0.28rem 0.7rem;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.76rem;
     line-height: 1.2;
-    border: 1px solid rgba(128, 128, 128, 0.4);
+    border: 1px solid var(--line, rgba(128, 128, 128, 0.3));
     border-radius: 999px;
-    color: inherit;
+    color: var(--ink-muted, inherit);
     text-decoration: none;
     vertical-align: middle;
-    transition: border-color 0.15s ease, opacity 0.15s ease;
+    transition: border-color 0.15s ease, color 0.15s ease;
   }
   .jump-to-comments:hover {
-    border-color: currentColor;
+    border-color: var(--accent, currentColor);
+    color: var(--accent, currentColor);
+    text-decoration: none;
   }
   .jump-to-comments > * {
     margin: 0 !important;
