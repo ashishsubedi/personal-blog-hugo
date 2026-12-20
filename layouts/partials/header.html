@@ -1,27 +1,26 @@
-<header class="intro-and-nav" role="banner">
-  <div>
-    <div class="intro">
-      <a
-        class="logo"
-        href="{{ .Site.BaseURL }}"
-        aria-label="{{ .Site.Title }} home page"
-      >
-        {{ with .Site.Params.navTitleText }}
-          <h1>{{ . }}</h1>
-        {{ else }}
-          <img 
-            src="{{ "images/logo.svg" }}" 
-            alt="{{ .Site.Params.logoAlt | default "Logo" }}"
-          >
-        {{ end }}
-      </a>
-      <p class="library-desc">
-        {{ with .Site.Params.description }} {{ . | markdownify }} {{ end }}
-      </p>
-    </div>
-    {{ partial "nav.html" . }}
-    {{ if eq .Site.Params.moveFooterToHeader true }}
-      {{ partial "footer.html" . }}
+<header class="site-header" role="banner">
+  <a class="site-brand" href="{{ "/" | relURL }}" aria-label="{{ .Site.Title }} home page">
+    {{ .Site.Params.navTitleText | default .Site.Title }}
+  </a>
+
+  <nav class="site-nav" aria-label="Main navigation">
+    {{ $current := . }}
+    {{ range .Site.Menus.nav }}
+      {{ if ne .Name "Home" }}
+        {{ $active := or ($current.IsMenuCurrent "nav" .) ($current.HasMenuCurrent "nav" .) }}
+        {{ $active = or $active (eq .Name $current.Title) }}
+        {{ $active = or $active (and (eq .Name "Blog") (eq $current.Section "blog")) }}
+        {{ $active = or $active (and (eq .Name "Dev Logs") (eq $current.Section "dlog")) }}
+        <a href="{{ .URL }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Name }}</a>
+      {{ end }}
     {{ end }}
-  </div>
+
+    {{ if ne .Site.Params.showThemeSwitcher false }}
+      <label class="theme-toggle" for="themer" title="Switch theme (Midnight Slate / Espresso Day)" aria-label="Toggle dark or light theme">
+        <input type="checkbox" id="themer" class="vh" aria-label="Dark theme">
+        <span class="icon-moon" aria-hidden="true">☾</span>
+        <span class="icon-sun" aria-hidden="true">☀</span>
+      </label>
+    {{ end }}
+  </nav>
 </header>

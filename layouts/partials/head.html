@@ -57,49 +57,23 @@
   <link rel="icon" type="image/png" sizes="16x16" href="{{ "favicon-16x16.png" | absURL }}"> 
   <link rel="manifest" href="{{ "site.webmanifest" | absURL }}"> 
   <link rel="mask-icon" href="{{ "safari-pinned-tab.svg" | absURL }}" color="#000000"> 
-  <meta name="msapplication-TileColor" content="#ffffff">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="msapplication-TileColor" content="#0f1218">
+  <meta name="theme-color" content="#0f1218">
 
-  <style>
-    body {
-      visibility: hidden;
-      opacity: 0;
-    }
-  </style>
-
-  <style id="darkTheme">
-    .intro-and-nav,
-    .main-and-footer {
-      filter: invert(100%);
-    }
-
-    * {
-      background-color: inherit
-    }
-
-    img:not([src*=".svg"]),
-    main img[src*="/images/"][src$=".svg"],
-    .colors,
-    iframe,
-    .demo-container {
-      filter: invert(100%);
-    }
-
-    #remark42 iframe {
-      background-color: transparent;
-    }
-
-    dialog.img-lightbox,
-    dialog.img-lightbox img {
-      filter: none !important;
-    }
-  </style>
+  <script>
+    (function () {
+      var defaultDark = {{ if .Site.Params.defaultDarkTheme }}true{{ else }}false{{ end }};
+      var stored = null;
+      try { stored = localStorage.getItem('darkTheme'); } catch (e) {}
+      var isDark = stored === null ? defaultDark : stored === 'true';
+      document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
+    })();
+  </script>
 
   <link rel="stylesheet" href="{{ "css/prism.css" | relURL }}" media="none" onload="this.media='all';">
 
-  {{ $templateStyles := resources.Get "css/template-styles.css" }}
-  {{ $styles := $templateStyles | resources.ExecuteAsTemplate "css/styles.css" . }}
-  <link rel="stylesheet" type="text/css" href="{{ $styles.RelPermalink }}">
+  {{ $customTheme := resources.Get "css/theme-custom.css" | minify | fingerprint }}
+  <link rel="stylesheet" type="text/css" href="{{ $customTheme.RelPermalink }}">
 
   {{ range .Site.Params.customCss }}
     <link rel="stylesheet" href="{{ . | relURL }}">

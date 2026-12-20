@@ -1,6 +1,31 @@
-{{ $templateDomScripts := resources.Get "js/template-dom-scripts.js" }}
-{{ $domScripts := $templateDomScripts | resources.ExecuteAsTemplate "js/dom-scripts.js" . }}
-<script src="{{ $domScripts.RelPermalink }}"></script>  
+<script>
+  (function () {
+    var defaultDark = {{ if .Site.Params.defaultDarkTheme }}true{{ else }}false{{ end }};
+    var checkbox = document.getElementById('themer');
+    var root = document.documentElement;
+    var metaTheme = document.querySelector('meta[name="theme-color"]');
+
+    function applyTheme(isDark, persist) {
+      root.setAttribute('data-theme', isDark ? 'dark' : 'light');
+      if (checkbox) checkbox.checked = isDark;
+      if (metaTheme) metaTheme.setAttribute('content', isDark ? '#0f1218' : '#faf5ec');
+      if (persist) {
+        try { localStorage.setItem('darkTheme', isDark ? 'true' : 'false'); } catch (e) {}
+      }
+    }
+
+    var stored = null;
+    try { stored = localStorage.getItem('darkTheme'); } catch (e) {}
+    var initialDark = stored === null ? defaultDark : stored === 'true';
+    applyTheme(initialDark, false);
+
+    if (checkbox) {
+      checkbox.addEventListener('change', function () {
+        applyTheme(checkbox.checked, true);
+      });
+    }
+  })();
+</script>
 
 <script src="{{ "js/prism.js" | relURL }}"></script>
 
@@ -8,7 +33,7 @@
 {{ $searchJs := resources.Get "js/search.js" | fingerprint }}
 <script src="{{ $searchJs.RelPermalink }}"></script>
 {{ $searchCss := resources.Get "css/search.css" | fingerprint }}
-<link rel="stylesheet" href="{{ $searchCss.RelPermalink }}"></link>
+<link rel="stylesheet" href="{{ $searchCss.RelPermalink }}">
 {{ end }}
 
 {{ range .Site.Params.customJs }}

@@ -1,14 +1,10 @@
-<footer role="contentinfo">
-  <div
-  {{ if eq .Site.Params.showThemeSwitcher false }}style="display: none;"{{ end }}
-  >
-    <label for="themer">
-      {{ T "dark_theme" }} <input type="checkbox" id="themer" class="vh">
-      <!-- Shows "on" or "off" -->
-      <span aria-hidden="true"></span>
-    </label>
+<footer class="site-footer" role="contentinfo">
+  <div>
+    {{ with .Site.Params.footer }}
+      {{ . | markdownify }}
+    {{ end }}
   </div>
-  {{ with .Site.Params.footer }}
-    {{ . | markdownify }}
-  {{ end }}
+  <div class="font-mono-meta" style="font-size: 0.72rem;">
+    <a href="{{ "/index.xml" | relURL }}" style="color: inherit;">RSS</a>
+  </div>
 </footer>

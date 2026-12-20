@@ -1,6 +1,6 @@
 {{ define "main" }}
   {{ $hasToc := and (eq .Params.toc true) (in .TableOfContents "<li>") }}
-  <main id="main"{{ if $hasToc }} class="has-toc"{{ end }}>
+  <main id="main" class="site-main{{ if $hasToc }} has-toc{{ end }}">
     <div class="blog-header">
       <h1>{{ .Title }}</h1>
 

@@ -1,0 +1,155 @@
+<svg
+  class="cat-scene"
+  id="terrace-cat"
+  viewBox="0 0 220 140"
+  role="img"
+  aria-label="Sleeping tabby cat on a terrace ledge beside a steaming cup of tea and stacked books under a crescent moon"
+>
+  <defs>
+    <radialGradient id="tc-moon-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f7d794" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#f7d794" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="tc-sun-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff0c8" stop-opacity="0.82" />
+      <stop offset="100%" stop-color="#f5c97a" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Crescent moon (click to switch theme) -->
+  <g class="moon-group moon-hit" transform="translate(168, 30)" tabindex="0" role="button" aria-label="Switch to light theme">
+    <title>Switch to Espresso Day</title>
+    <circle cx="0" cy="0" r="34" fill="url(#tc-moon-halo)" />
+    <path d="M8 -14a16 16 0 1 0 13 24 13 13 0 1 1 -13 -24z" fill="#fde3a7" />
+  </g>
+
+  <!-- Soft golden sun (click to switch theme) -->
+  <g class="sun-group sun-hit" transform="translate(168, 34)" tabindex="0" role="button" aria-label="Switch to dark theme">
+    <title>Switch to Midnight Slate</title>
+    <circle cx="0" cy="0" r="42" fill="url(#tc-sun-halo)" />
+    <circle cx="0" cy="0" r="15" fill="#fff4d6" opacity="0.95" />
+  </g>
+
+  <!-- Subtle distant church spire & two warm glowing windows -->
+  <g opacity="0.6">
+    <path d="M12 116 L22 116 L22 100 L17 85 L12 100 Z" fill="var(--hill-far)" />
+    <rect x="28" y="104" width="20" height="12" fill="var(--hill-far)" />
+    <rect class="win-flicker" x="32" y="108" width="2.8" height="3.8" rx="0.5" fill="var(--window-lit)" />
+    <rect x="40" y="108" width="2.8" height="3.8" rx="0.5" fill="var(--window-lit)" opacity="0.6" />
+  </g>
+
+  <!-- Wooden terrace ledge flush on the hairline divider -->
+  <rect x="0" y="114" width="220" height="7" rx="1.5" fill="var(--ledge)" stroke="var(--line-accent)" stroke-width="0.9" />
+
+  <!-- Small stacked books -->
+  <rect x="170" y="106" width="34" height="8" rx="1.2" fill="var(--accent-warm)" opacity="0.72" stroke="var(--cat-rim)" stroke-width="0.85" />
+  <rect x="174" y="99" width="28" height="7" rx="1.2" fill="var(--bg-elevated)" stroke="var(--cat-rim)" stroke-width="0.85" />
+
+  <!-- Interactive steaming teacup -->
+  <g class="tea-hit" id="terrace-tea" transform="translate(148, 93)" tabindex="0" role="button" aria-label="Warm cup of tea">
+    <title>Click for steam</title>
+    <path class="steam-1" d="M6 -1 C4 -6, 10 -10, 7 -15" fill="none" stroke="var(--ink-muted)" stroke-width="1.2" stroke-linecap="round" />
+    <path class="steam-2" d="M12 -1 C14 -6, 8 -9, 12 -14" fill="none" stroke="var(--ink-muted)" stroke-width="1.1" stroke-linecap="round" />
+    <path d="M2 7 H16 L14.5 19 Q9 21.5 3.5 19 Z" fill="var(--bg-elevated)" stroke="var(--cat-rim)" stroke-width="1.2" />
+    <path d="M15.5 10 Q20.5 10 19.5 14 Q19 16.8 14.8 16" fill="none" stroke="var(--cat-rim)" stroke-width="1.2" />
+  </g>
+
+  <!-- Interactive sleeping tabby cat -->
+  <g class="cat-hit" id="terrace-kitty" transform="translate(56, 74)" tabindex="0" role="button" aria-label="Pet the sleeping cat">
+    <title>Click to pet</title>
+    <g class="cat-body-bounce">
+      <path class="cat-tail" d="M18 32 C2 34, -2 22, 8 18 C14 16, 18 22, 16 27" fill="none" stroke="var(--cat-fill)" stroke-width="6.5" stroke-linecap="round" />
+      <path class="cat-tail" d="M18 32 C2 34, -2 22, 8 18" fill="none" stroke="var(--cat-rim)" stroke-width="1.1" stroke-linecap="round" opacity="0.72" />
+      <g class="cat-breathe">
+        <ellipse cx="44" cy="27" rx="28" ry="14.5" fill="var(--cat-fill)" stroke="var(--cat-rim)" stroke-width="1.25" />
+        <path d="M36 14.5 Q38 20 35 25 M44 13.5 Q46 19 44 25 M52 14.5 Q53 19 51 24" fill="none" stroke="var(--cat-stripe)" stroke-width="2.1" stroke-linecap="round" />
+      </g>
+      <ellipse cx="64" cy="27" rx="13.5" ry="11.5" fill="var(--cat-fill)" stroke="var(--cat-rim)" stroke-width="1.25" />
+      <path d="M54 19 L51 8 L61 16 Z" fill="var(--cat-fill)" stroke="var(--cat-rim)" stroke-width="1.2" stroke-linejoin="round" />
+      <path class="ear-twitch" d="M67 16 L74 8 L76 20 Z" fill="var(--cat-fill)" stroke="var(--cat-rim)" stroke-width="1.2" stroke-linejoin="round" />
+      <path d="M57 27 Q60 30 63 27" fill="none" stroke="var(--cat-rim)" stroke-width="1.25" stroke-linecap="round" />
+      <path d="M68 27 Q71 30 74 27" fill="none" stroke="var(--cat-rim)" stroke-width="1.25" stroke-linecap="round" />
+      <circle cx="65.5" cy="30.5" r="1.1" fill="var(--accent)" />
+    </g>
+  </g>
+
+  <!-- Floating micro-interactions layer -->
+  <g id="terrace-fx" aria-hidden="true"></g>
+</svg>
+
+<script>
+  (function () {
+    var svg = document.getElementById('terrace-cat');
+    var kitty = document.getElementById('terrace-kitty');
+    var tea = document.getElementById('terrace-tea');
+    var fx = document.getElementById('terrace-fx');
+    if (!svg || !fx) return;
+
+    var ns = 'http://www.w3.org/2000/svg';
+    var notes = ['purr', '♡', 'z', 'mrrp', 'zz'];
+    var petCount = 0;
+    var petTimer = null;
+
+    function spawnPurr() {
+      var el = document.createElementNS(ns, 'text');
+      el.setAttribute('class', 'purr-bubble');
+      el.setAttribute('x', String(118 + (Math.random() * 14 - 7)));
+      el.setAttribute('y', String(74));
+      el.style.setProperty('--px', (Math.random() * 18 - 6).toFixed(1) + 'px');
+      el.textContent = notes[petCount % notes.length];
+      petCount += 1;
+      fx.appendChild(el);
+      setTimeout(function () { el.remove(); }, 1550);
+    }
+
+    function petCat() {
+      kitty.classList.remove('is-petted');
+      void kitty.getBBox();
+      kitty.classList.add('is-petted');
+      spawnPurr();
+      clearTimeout(petTimer);
+      petTimer = setTimeout(function () {
+        kitty.classList.remove('is-petted');
+      }, 1500);
+    }
+
+    function puffTea() {
+      for (var i = 0; i < 2; i++) {
+        var p = document.createElementNS(ns, 'path');
+        p.setAttribute('class', 'tea-puff');
+        var x = 155 + i * 5;
+        p.setAttribute('d', 'M' + x + ' 96 C' + (x - 2.5) + ' 90, ' + (x + 3) + ' 86, ' + x + ' 80');
+        p.style.setProperty('--dx', (i === 0 ? -2 : 2) + 'px');
+        p.style.animationDelay = (i * 0.14) + 's';
+        fx.appendChild(p);
+        (function (node) {
+          setTimeout(function () { node.remove(); }, 1550);
+        })(p);
+      }
+    }
+
+    function triggerToggle() {
+      var checkbox = document.getElementById('themer');
+      if (!checkbox) return;
+      checkbox.checked = !checkbox.checked;
+      checkbox.dispatchEvent(new Event('change', { bubbles: true }));
+    }
+
+    kitty.addEventListener('click', petCat);
+    kitty.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); petCat(); }
+    });
+
+    tea.addEventListener('click', puffTea);
+    tea.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); puffTea(); }
+    });
+
+    svg.querySelectorAll('.moon-hit, .sun-hit').forEach(function (el) {
+      el.addEventListener('click', triggerToggle);
+      el.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); triggerToggle(); }
+      });
+    });
+  })();
+</script>
